@@ -1,0 +1,14 @@
+{
+  "name": "project",
+  "uuid": "ac5a3f54-9ca2-4db5-b6e8-06cb2d4c2c12",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cocos/creator-types": "3.8.8",
+    "vitest": "^5.1.2"
+  }
+}

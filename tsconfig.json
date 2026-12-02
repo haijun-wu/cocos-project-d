@@ -1,0 +1,11 @@
+{
+  /* Base configuration. Do not edit this field. */
+  "extends": "./temp/tsconfig.cocos.json",
+
+  /* Add your custom configuration here. */
+  "compilerOptions": {
+    "strict": false,
+    /* 只检查自己的代码，不检查引擎生成的 cc.d.ts / jsb.d.ts（它们自身用较老的 TS 写法）。 */
+    "skipLibCheck": true
+  }
+}
